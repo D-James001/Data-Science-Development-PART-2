@@ -10,25 +10,26 @@
 [![Curriculum](https://img.shields.io/badge/AltSchool%20Africa-Data%20Science%20Semester%203-darkgreen.svg)](https://altschoolafrica.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-An end-to-end Data Science and Machine Learning development portfolio documenting applied machine learning workflows, advanced exploratory data analysis (EDA), feature engineering, statistical modeling, and model evaluation diagnostics.
+An end-to-end Data Science and Machine Learning development portfolio documenting applied machine learning workflows, advanced exploratory data analysis (EDA), business-valued data visualization, collinearity auditing, and Scikit-Learn modeling pipeline foundations.
 
 ---
 
 > [!IMPORTANT]
 > ### ⚠️ Educational Use Disclaimer & Caveat
-> The dataset utilized in this repository is statistically modeled **strictly for educational and instructional purposes** . **It is not an official census representation or empirical reflection of the actual United States Educational System, individual school districts, or real operating institutions.** All metrics, identifiers, and institutional figures are synthetic models designed to demonstrate data science and machine learning techniques.
+> The dataset utilized in this repository is statistically modeled **strictly for educational and instructional purposes**. **It is not an official census representation or empirical reflection of the actual United States Educational System, individual school districts, or real operating institutions.** All metrics, identifiers, and institutional figures are synthetic models designed to demonstrate data science and machine learning techniques.
 
 ---
 
 ## 📌 Executive Summary
 
-Modern machine learning is far more than tuning hyperparameters—it is an iterative, rigorous engineering discipline where visualization and statistical exploration drive data quality, model selection, and diagnostic troubleshooting. 
+Modern machine learning is far more than tuning hyperparameters—it is an iterative, rigorous engineering discipline where visualization, statistical auditing, and clean data architecture drive model quality, stakeholder trust, and strategic decision-making.
 
 This repository (**Part 2** of the Data Science Development series) captures hands-on development milestones across the full Machine Learning lifecycle:
 - **Phase 1: Exploratory Data Analysis & Preprocessing** — Uncovering structural data distributions, skewness, socioeconomic gradients, and missingness patterns.
-- **Phase 2: Feature Engineering & Transformation** — Scaling, categorical encodings, interaction variables, and handling hierarchical domain metrics.
-- **Phase 3: Model Diagnostics & Evaluation** — Confusion matrices, bias vs. variance tradeoffs, dimensionality reduction, and decision boundary interpretation.
-- **Phase 4: Business Value & Stakeholder Communication** — Translating ML outputs into actionable, stakeholder-ready business insights and strategic resource allocation frameworks.
+- **Phase 2: Feature Engineering & Collinearity Auditing** — Scaling, categorical encodings, interaction variables, and Pearson collinearity pruning.
+- **Phase 3: Model Diagnostics & Evaluation** — Confusion matrices, bias vs. variance tradeoffs, dimensionality reduction (PCA), and decision boundary interpretation.
+- **Phase 4: Business Value & Stakeholder Communication** — Translating ML outputs into actionable, stakeholder-ready business insights, lever discovery, and strategic resource allocation frameworks.
+- **Phase 5: Scikit-Learn Pipeline Architecture** — Formalizing ML model taxonomies, feature/target matrix separation, and leakage-free preprocessing workflows (`SimpleImputer`, `OneHotEncoder`).
 
 ---
 
@@ -38,14 +39,14 @@ The table below tracks the progressive activities, modules, and laboratory miles
 
 | Day / Milestone | Module / Activity | Core Focus & Techniques | Artifacts & Notebooks | Status |
 |---|---|---|---|:---:|
-| **Day 1** | **Machine Learning Visualization Pipeline** | • Computational role of visualization in ML<br>• Univariate distribution & skewness analysis (KDE, Histograms)<br>• Subgroup equity analysis via Title I Boxplots<br>• Multivariate interaction scatter plots (Socioeconomic factors vs. Math proficiency across governance controls) | [`day-1 ML Visualization.ipynb`](day-1%20ML%20Visualization.ipynb)<br>[`us_education_system_data_dictionary.md`](us_education_system_data_dictionary.md) | ✅ **Completed** |
-| **Day 2** | **ML Visualization Continuation — Correlation, Classification & Dimensionality Reduction** | • Correlation matrix heatmaps for feature redundancy detection<br>• Supervised classification with Random Forest (above/below median math proficiency)<br>• Confusion matrix visualization & model diagnostics<br>• Dimensionality reduction via PCA (2D projections of feature space)<br>• Standardization with `StandardScaler` | [`day-2-ml-visualization-continuation.ipynb`](day-2-ml-visualization-continuation.ipynb)<br>[`Correlation matrix.png`](Correlation%20matrix.png)<br>[`Confusion Matrix.png`](Confusion%20Matrix.png)<br>[`2D PCA Projection.png`](2D%20PCA%20Projection.png) | ✅ **Completed** |
-| **Day 3** | **Business Value of Data Visualization for ML** | • Bridging the gap between ML model accuracy and stakeholder trust<br>• Resource allocation audit: per-pupil expenditure distribution analysis<br>• Title I funding tier proficiency gap analysis (16–22 point structural deficit)<br>• Strategic \$50M intervention fund allocation framework across four evidence-based pillars<br>• ROI-driven data storytelling for executive decision-making | [`day-3-business-value-of-data-visualization-for-ml.ipynb`](day-3-business-value-of-data-visualization-for-ml.ipynb)<br>[`Resources Allocation.png`](Resources%20Allocation.png) | ✅ **Completed** |
-| **Day 4** | **Data Cleaning & Missing Value Imputation** | • Handling structural vs. random missingness (SAT/ACT/AP across grade tiers)<br>• Median/mode grouping & KNN imputation strategies<br>• Outlier detection & robust capping methods | *Upcoming Milestone* | 🔄 **In Pipeline** |
-| **Day 5** | **Feature Engineering & Transformation** | • Log-transformation for right-skewed funding variables<br>• One-Hot & Target encoding for high-cardinality locales & controls<br>• Interaction terms & multicollinearity diagnostics (VIF) | *Upcoming Milestone* | 🔄 **In Pipeline** |
-| **Day 6** | **Supervised Modeling (Regression & Classification)** | • Predicting 4-year graduation rates & math proficiency<br>• Baseline models (Linear/Ridge/Lasso vs. Random Forest & XGBoost)<br>• Cross-validation & hyperparameter tuning | *Upcoming Milestone* | 🔄 **In Pipeline** |
-| **Day 7** | **Model Evaluation, Diagnostics & Fairness** | • Residual diagnostic plots & learning curves<br>• ROC-AUC, Precision-Recall curves<br>• Bias vs. Variance diagnostic audits across socioeconomic subgroups | *Upcoming Milestone* | 🔄 **In Pipeline** |
-| **Day 8+** | **Unsupervised Clustering & Pipeline Deployment** | • K-Means & Hierarchical Clustering for institutional segmentation<br>• Dimensionality reduction (PCA / t-SNE)<br>• Reproducible ML pipeline scripts | *Upcoming Milestone* | 🔄 **In Pipeline** |
+| **Day 1** | **Machine Learning Visualization Pipeline** | • Computational role of visualization in ML<br>• Univariate distribution & skewness analysis (KDE, Histograms)<br>• Subgroup equity analysis via Title I Boxplots<br>• Multivariate interaction scatter plots (Socioeconomic factors vs. Math proficiency across governance controls) | [`DAY-1 ML Visualization.ipynb`](DAY-1%20ML%20Visualization.ipynb)<br>[`us_education_system_data_dictionary.md`](us_education_system_data_dictionary.md) | ✅ **Completed** |
+| **Day 2** | **ML Visualization Continuation — Correlation, Classification & Dimensionality Reduction** | • Correlation matrix heatmaps for feature redundancy detection<br>• Supervised classification with Random Forest (above/below median math proficiency)<br>• Confusion matrix visualization & model diagnostics<br>• Dimensionality reduction via PCA (2D projections of feature space)<br>• Standardization with `StandardScaler` | [`DAY-2-ml-visualization-continuation.ipynb`](DAY-2-ml-visualization-continuation.ipynb)<br>[`Correlation matrix.png`](Correlation%20matrix.png)<br>[`Confusion Matrix.png`](Confusion%20Matrix.png)<br>[`2D PCA Projection.png`](2D%20PCA%20Projection.png) | ✅ **Completed** |
+| **Day 3** | **Business Value of Data Visualization for ML** | • Bridging the gap between ML model accuracy and stakeholder trust<br>• Resource allocation audit: per-pupil expenditure distribution analysis<br>• Title I funding tier proficiency gap analysis (16–22 point structural deficit)<br>• Strategic \$50M intervention fund allocation framework across four evidence-based pillars<br>• ROI-driven data storytelling for executive decision-making | [`DAY-3-business-value-of-data-visualization-for-ml.ipynb`](DAY-3-business-value-of-data-visualization-for-ml.ipynb)<br>[`Resources Allocation.png`](Resources%20Allocation.png) | ✅ **Completed** |
+| **Day 4** | **Business Value of Data Visualization for ML (Cont.) — Lever Discovery & Collinearity Audit** | • 4D multivariate business lever scatter plots (`control` & `title_i_status` vs. economic need & expenditure)<br>• Empirical validation of the Capital Cushioning Effect ("Beat-the-Odds" Title I schools)<br>• 9-indicator Pearson correlation heatmap & shared variance ($R^2$) collinearity audit<br>• Pruning redundant features (`FRPL` vs. `Broadband` $r = -0.78$, `Math` vs. `Reading` $r = +0.77$) & flagging low-ROI levers (`student_teacher_ratio` $r = -0.05$) | [`DAY_4_Business_Value_of_Data_Visualization_for_ML_Cont.ipynb`](DAY_4_Business_Value_of_Data_Visualization_for_ML_Cont.ipynb)<br>[`Business Lever Analysis.png`](Business%20Lever%20Analysis.png)<br>[`Business Lever Analysis - Title Status.png`](Business%20Lever%20Analysis%20-%20Title%20Status.png) | ✅ **Completed** |
+| **Day 5** | **Introduction to Machine Learning & Scikit-Learn Pipeline Foundations** | • Paradigm shift: Traditional Programming vs. Machine Learning (`Data + Known Outputs -> Learned Rules`)<br>• ML taxonomy: Supervised (Classification/Regression) vs. Unsupervised (Clustering/Dimensionality Reduction)<br>• Scikit-Learn Estimator API (`Feature Matrix X`, `Target Vector y`) & 5-step modeling workflow<br>• Leakage-free preprocessing setup (`dropna`, `SimpleImputer`, `OneHotEncoder`) on the US Education dataset | [`DAY_5_Introduction_to_ML.ipynb`](DAY_5_Introduction_to_ML.ipynb)<br>[`Evolution of ML.jpg`](Evolution%20of%20ML.jpg)<br>[`Categories of ML Model.jpg`](Categories%20of%20ML%20Model.jpg)<br>[`Features & Target.jpg`](Features%20%26%20Target.jpg) | ✅ **Completed** |
+| **Day 6** | **Preprocessing Pipelines, Encoding & Supervised Modeling** | • Composing `ColumnTransformer` pipelines with `SimpleImputer`, `StandardScaler` & `OneHotEncoder`<br>• Predicting `math_proficiency_pct` & `graduation_rate_pct`<br>• Baseline models (Linear/Ridge/Lasso vs. Random Forest & Gradient Boosting) | *Upcoming Milestone* | 🔄 **In Pipeline** |
+| **Day 7** | **Model Evaluation, Diagnostics & Fairness** | • Cross-validation, hyperparameter tuning & learning curves<br>• Residual diagnostic plots, ROC-AUC & Precision-Recall curves<br>• Bias vs. Variance & equity diagnostic audits across Title I subgroups | *Upcoming Milestone* | 🔄 **In Pipeline** |
+| **Day 8+** | **Unsupervised Clustering & Pipeline Deployment** | • K-Means & Hierarchical Clustering for institutional segmentation<br>• Advanced dimensionality reduction (PCA / t-SNE / UMAP)<br>• Reproducible end-to-end ML pipeline scripts | *Upcoming Milestone* | 🔄 **In Pipeline** |
 
 ---
 
@@ -169,6 +170,57 @@ The notebook models a real-world advisory scenario: **advising a State Departmen
 
 ---
 
+## 🔬 Deep Dive: Day 4 — Business Lever Discovery & Feature Collinearity Audit
+
+Day 4 extends the \$50M State Department of Education advisory scenario into **Step 3 (Discovering Business Levers)** and **Step 4 (Eliminating Redundant Features)**, uniting domain strategy with statistical feature selection.
+
+### Key Analytical Highlights from Day 4 Notebook
+
+1. **4D Business Lever Discovery — Economic Need vs. Governance & Funding**:
+   - Built multilayered scatter visualizations encoding `percent_free_reduced_lunch` (X-axis), `math_proficiency_pct` (Y-axis), `per_pupil_expenditure_usd` (bubble size), and `control` / `title_i_status` (color hue).
+   - **Governance Neutrality Finding**: Across all 5 governance structures (`Public`, `Public Charter`, `Private Religious`, `Private For-Profit`, `Private Non-Profit`), math proficiency declines at virtually the same slope as economic need rises (`0%` to `98%` FRPL) — proving governance conversion alone does not immunize schools against concentrated poverty.
+   - **Statutory Policy Cliffs & Capital Cushioning**: Within the `Title I Schoolwide` tier (`≥ 40%` FRPL), institutions receiving higher per-pupil expenditures (`\$24,000–\$48,000+`) cluster along the upper edge of their poverty band (`60%–85%` proficiency), validating needs-weighted capital investment.
+
+2. **9-Indicator Collinearity & Feature Redundancy Audit**:
+   - Computed pairwise Pearson correlation coefficients ($r$) and shared variance ($R^2$) across nine core numeric indicators to prevent multicollinearity and misallocated policy spending:
+
+| Feature Pair / Driver | Pearson ($r$) | Shared Variance ($R^2$) | Modeling & Policy Action |
+|---| :---: | :---: |---|
+| `percent_free_reduced_lunch` ↔ `broadband_access_pct` | **`-0.78`** | **60.8%** | **Socio-Digital Divide:** Avoid pairing both in unregularized linear models; bundle connectivity grants with Title I funding. |
+| `math_proficiency_pct` ↔ `reading_proficiency_pct` | **`+0.77`** | **59.3%** | **Co-Moving Outcomes:** Do not use reading scores to predict math; combine into a composite index or separate targets. |
+| `percent_free_reduced_lunch` ↔ `math` / `reading_proficiency_pct` | **`-0.62`** | **38.4%** | **Primary Performance Driver:** Economic need is the strongest negative predictor of academic outcomes. |
+| `reading` / `math_proficiency_pct` ↔ `graduation_rate_pct` | **`+0.52` / `+0.51`** | **27.0% / 26.0%** | **Academic Funnel:** Early literacy and numeracy directly drive high school completion. |
+| `per_pupil_expenditure_usd` ↔ `math` / `reading_proficiency_pct` | **`+0.34` / `+0.32`** | **11.6% / 10.2%** | **Actionable Financial Lever:** Positive returns to spending, currently diluted by regressive baseline funding (`r = -0.30` with FRPL). |
+| `student_teacher_ratio` ↔ Academic Outcomes | **`-0.05` to `-0.08`** | **< 0.7%** | **Low-ROI Lever:** Near-zero linear impact; prevents wasting intervention funds on blanket class-size reductions. |
+
+---
+
+## 🔬 Deep Dive: Day 5 — Introduction to Machine Learning & Scikit-Learn Pipeline Foundations
+
+Day 5 establishes the theoretical and engineering foundation for predictive modeling in Python using Scikit-Learn.
+
+### Key Concepts & Implementation Highlights from Day 5 Notebook
+
+1. **The ML Paradigm Shift & Model Taxonomy**:
+   - Contrasts **Traditional Software Engineering** (`Data + Handwritten Rules → Output`) with **Machine Learning** (`Data + Known Outputs → Learned Rules`) across real-world domains such as academic outcome prediction and fraud detection ([`Evolution of ML.jpg`](Evolution%20of%20ML.jpg)).
+   - Maps the **ML Model Taxonomy** ([`Categories of ML Model.jpg`](Categories%20of%20ML%20Model.jpg)):
+     - **Supervised Learning**: Continuous prediction (**Regression**) & discrete label prediction (**Classification**).
+     - **Unsupervised Learning**: Pattern grouping (**Clustering**) & latent subspace compression (**Dimensionality Reduction**).
+
+2. **Scikit-Learn Data Representation & 5-Step Estimator Workflow**:
+   - Formalizes tabular separation into the **Feature Matrix ($X$)** and **Target Vector ($y$)** ([`Features & Target.jpg`](Features%20%26%20Target.jpg)).
+   - Establishes the canonical **5-Step Scikit-Learn Estimator Pattern**:
+     1. Choose a model class → 2. Configure hyperparameters → 3. Format & preprocess data → 4. Fit the model (`model.fit(X, y)`) → 5. Apply to unseen data (`model.predict(X_test)`).
+
+3. **Applied Case Study — Education Performance Prediction Setup**:
+   - Configured structured predictor groups on `us_education_system_dataset.csv`:
+     - **Numeric Features**: `['per_pupil_expenditure_usd', 'student_teacher_ratio', 'percent_free_reduced_lunch']`
+     - **Categorical Features**: `['title_i_status', 'control']`
+     - **Target Variable**: `'math_proficiency_pct'`
+   - Performed leakage-free target filtering (`dropna(subset=[target_col])`) and initialized `SimpleImputer` and `OneHotEncoder` transformers for upcoming modeling pipelines.
+
+---
+
 ## 📊 Dataset Architecture & NCES Alignment
 
 The core laboratory dataset models an educational ecosystem of **5,000 institutions** across all 50 US States and the District of Columbia, aligned with U.S. Department of Education (NCES Common Core of Data / IPEDS) reporting frameworks.
@@ -191,19 +243,26 @@ The core laboratory dataset models an educational ecosystem of **5,000 instituti
 
 ```text
 Data-Science-Development-PART-2/
-├── .gitignore                                     # Git ignore patterns for Python, Jupyter, and OS artifacts
-├── LICENSE                                        # Open-source MIT License
-├── README.md                                      # Comprehensive portfolio documentation & activity tracker
-├── requirements.txt                               # Pinned Python package dependencies for reproducibility
-├── day-1 ML Visualization.ipynb                   # Day 1: ML visualization pipeline & exploratory analysis
-├── day-2-ml-visualization-continuation.ipynb      # Day 2: Correlation, classification & PCA workflows
-├── day-3-business-value-of-data-visualization-for-ml.ipynb  # Day 3: Business value & stakeholder communication
-├── us_education_system_data_dictionary.md         # Detailed data dictionary, schema descriptions, & analytical cases
-├── us_education_system_dataset.csv                # Modeled dataset of 5,000 educational institutions
-├── Correlation matrix.png                         # Day 2 Output: Heatmap of feature correlations
-├── Confusion Matrix.png                           # Day 2 Output: Random Forest classification confusion matrix
-├── 2D PCA Projection.png                          # Day 2 Output: PCA 2D embedding of feature space
-└── Resources Allocation.png                       # Day 3 Output: Financial spending & Title I proficiency audit
+├── .gitignore                                                  # Git ignore patterns for Python, Jupyter, and OS artifacts
+├── LICENSE                                                     # Open-source MIT License
+├── README.md                                                   # Comprehensive portfolio documentation & activity tracker
+├── requirements.txt                                            # Pinned Python package dependencies for reproducibility
+├── DAY-1 ML Visualization.ipynb                                # Day 1: ML visualization pipeline & exploratory analysis
+├── DAY-2-ml-visualization-continuation.ipynb                   # Day 2: Correlation, classification & PCA workflows
+├── DAY-3-business-value-of-data-visualization-for-ml.ipynb     # Day 3: Business value & stakeholder communication
+├── DAY_4_Business_Value_of_Data_Visualization_for_ML_Cont.ipynb # Day 4: Business levers & collinearity audit
+├── DAY_5_Introduction_to_ML.ipynb                              # Day 5: ML foundations & Scikit-Learn estimator workflow
+├── us_education_system_data_dictionary.md                      # Detailed data dictionary, schema descriptions, & analytical cases
+├── us_education_system_dataset.csv                             # Modeled dataset of 5,000 educational institutions
+├── Correlation matrix.png                                      # Day 2 Output: Heatmap of feature correlations
+├── Confusion Matrix.png                                        # Day 2 Output: Random Forest classification confusion matrix
+├── 2D PCA Projection.png                                       # Day 2 Output: PCA 2D embedding of feature space
+├── Resources Allocation.png                                    # Day 3 Output: Financial spending & Title I proficiency audit
+├── Business Lever Analysis.png                                 # Day 4 Output: 4D lever plot by institutional governance
+├── Business Lever Analysis - Title Status.png                  # Day 4 Output: 4D lever plot by federal Title I status
+├── Evolution of ML.jpg                                         # Day 5 Visual: Traditional Programming vs. Machine Learning
+├── Categories of ML Model.jpg                                  # Day 5 Visual: Supervised vs. Unsupervised ML taxonomy
+└── Features & Target.jpg                                       # Day 5 Visual: Scikit-Learn Feature Matrix (X) & Target (y)
 ```
 
 ---
@@ -243,7 +302,7 @@ jupyter lab
 # or
 jupyter notebook
 ```
-Open the Day 1, Day 2, or Day 3 notebook and run all cells sequentially. The notebooks automatically detect local dataset availability or Kaggle execution paths.
+Open any notebook (`DAY-1` through `DAY_5`) and run all cells sequentially. The notebooks automatically detect local dataset availability or Google Colab/Kaggle execution paths.
 
 ---
 
@@ -252,7 +311,7 @@ Open the Day 1, Day 2, or Day 3 notebook and run all cells sequentially. The not
 - **Programming Language:** Python 3.10+
 - **Data Manipulation:** `pandas`, `numpy`
 - **Data Visualization:** `matplotlib`, `seaborn`
-- **Machine Learning:** `scikit-learn` (Random Forest, PCA, StandardScaler, train/test split, confusion matrix)
+- **Machine Learning:** `scikit-learn` (`RandomForestClassifier`, `PCA`, `StandardScaler`, `SimpleImputer`, `OneHotEncoder`, `train_test_split`, `confusion_matrix`)
 - **Interactive Computing:** `jupyter`, `ipykernel`
 - **Version Control & Collaboration:** Git, GitHub
 
